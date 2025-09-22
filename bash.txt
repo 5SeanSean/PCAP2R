@@ -1,0 +1,5 @@
+python -m venv venv
+venv\Scripts\activate 
+pip install dpkt pandas numpy
+code .
+python pcap_to_r.py capture.pcap --output network_analysis --format csv
